@@ -16,13 +16,13 @@ export default function AssessmentPage() {
       height: '',
       weight: '',
     },
-    lifestyle: {
-      smoking: '',
-      alcohol: '',
-      exerciseFrequency: '',
-      dietType: '',
-      sleepHours: '',
-    },
+      lifestyle: {
+        smoking: '',
+        alcohol: '',
+        physicalActivity: '',
+        dietType: '',
+        sleepHours: '',
+      },
     medicalHistory: {
       diabetes: '',
       hypertension: '',
@@ -39,6 +39,11 @@ export default function AssessmentPage() {
       slowHealing: '',
       blurredVision: '',
       tingling: '',
+    },
+    goals: {
+      weightLoss: '',
+      diabetesManagement: '',
+      generalHealth: '',
     },
   });
   const [results, setResults] = useState<AssessmentResultsProps['results'] | null>(null);
@@ -83,7 +88,7 @@ export default function AssessmentPage() {
       lifestyle: {
         smoking: '',
         alcohol: '',
-        exerciseFrequency: '',
+        physicalActivity: '',
         dietType: '',
         sleepHours: '',
       },
@@ -103,6 +108,11 @@ export default function AssessmentPage() {
         slowHealing: '',
         blurredVision: '',
         tingling: '',
+      },
+      goals: {
+        weightLoss: '',
+        diabetesManagement: '',
+        generalHealth: '',
       },
     });
   };
@@ -191,7 +201,7 @@ export default function AssessmentPage() {
                   <div className="space-y-2 text-sm">
                     <p><span className="font-medium">Smoking:</span> {assessmentData.lifestyle.smoking}</p>
                     <p><span className="font-medium">Alcohol:</span> {assessmentData.lifestyle.alcohol}</p>
-                    <p><span className="font-medium">Exercise:</span> {assessmentData.lifestyle.exerciseFrequency}</p>
+                    <p><span className="font-medium">Exercise:</span> {assessmentData.lifestyle.physicalActivity}</p>
                     <p><span className="font-medium">Diet:</span> {assessmentData.lifestyle.dietType}</p>
                   </div>
                 </div>
