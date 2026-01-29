@@ -27,7 +27,7 @@ export default function ShopPage() {
         const data = await response.json();
         setProducts(data.products || []);
         // Extract unique categories
-        const uniqueCategories = [...new Set(data.products?.map((p: Product) => p.category) || [])];
+        const uniqueCategories = [...new Set(data.products?.map((p: Product) => p.category).filter(Boolean) || [])] as string[];
         setCategories(uniqueCategories);
       }
     } catch (error) {
