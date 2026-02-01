@@ -114,7 +114,7 @@ export const assessmentAPI = {
     return apiRequest(`/assessment/${id}`);
   },
 
-  update: async (id: string, responses: any, completed?: boolean): Promise<ApiResponse<Assessment>> => {
+  update: async (id: string, responses: Assessment['responses'], completed?: boolean): Promise<ApiResponse<Assessment>> => {
     return apiRequest(`/assessment/${id}`, {
       method: 'PUT',
       body: JSON.stringify({ responses, completed }),
@@ -313,7 +313,7 @@ export const adminAPI = {
     return apiRequest(`/admin/orders${query ? `?${query}` : ''}`);
   },
 
-  getAnalytics: async (): Promise<ApiResponse<any>> => {
+  getAnalytics: async (): Promise<ApiResponse<Record<string, unknown>>> => {
     return apiRequest('/admin/analytics');
   },
 };

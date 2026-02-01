@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
-
+import Image from 'next/image';
 const Navbar = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
@@ -20,11 +20,13 @@ const Navbar = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
-            <img
-        src="/public/logo.svg"
-        alt="obetiq logo"
-        className="h-11 w-11"
-      />
+          <Image
+            src="/logo.svg"
+            alt="obetiq logo"
+            width={44}
+            height={44}
+            className="h-11 w-11"
+          />
 
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center space-x-8">

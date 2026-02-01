@@ -12,7 +12,7 @@ export default function ContactPage() {
             </h1>
             <p className="mt-4 text-xl text-gray-700 max-w-3xl mx-auto">
               Have questions about our services? Need support with your health journey?
-              We're here to help you every step of the way.
+              We&apos;re here to help you every step of the way.
             </p>
           </div>
         </div>

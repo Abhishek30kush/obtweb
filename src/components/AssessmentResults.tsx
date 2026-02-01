@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
-import { Assessment } from '@/types';
+import { Assessment, AssessmentFormData } from '@/types';
 
 interface AssessmentResultsProps {
   results: Assessment['calculatedResults'];

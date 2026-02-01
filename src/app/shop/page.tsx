@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { Product } from '@/types';
 
 export default function ShopPage() {
@@ -118,7 +119,7 @@ export default function ShopPage() {
                 onChange={(e) => setSelectedCategory(e.target.value)}
                 className="px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-red-500"
               >
-                <option value="all">All Categories</option>
+                <option value="all" className='text-red-500'>All Categories</option>
                 {categories.map(category => (
                   <option key={category} value={category}>
                     {category.charAt(0).toUpperCase() + category.slice(1)}
@@ -145,9 +146,11 @@ export default function ShopPage() {
                 {/* Product Image */}
                 <div className="aspect-w-1 aspect-h-1 bg-gray-200 flex items-center justify-center">
                   {product.images && product.images.length > 0 ? (
-                    <img
+                    <Image
                       src={product.images[0]}
                       alt={product.name}
+                      width={300}
+                      height={192}
                       className="w-full h-48 object-cover"
                     />
                   ) : (

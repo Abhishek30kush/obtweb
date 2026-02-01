@@ -248,7 +248,7 @@ export default function ServicesPage() {
             </div>
             <p className="text-gray-600 text-sm mb-4">
               "The personalized diet plan completely changed my approach to managing diabetes.
-              I've lost 15kg and my blood sugar levels are finally stable."
+              I&apos;ve lost 15kg and my blood sugar levels are finally stable."
             </p>
             <div className="text-xs text-gray-500">Used: Diet Plans, Health Monitoring</div>
           </div>

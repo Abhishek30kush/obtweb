@@ -33,7 +33,7 @@ const AssessmentForm = ({ assessmentData, setAssessmentData, onNext }: Assessmen
       // Lifestyle validation
       if (!assessmentData.lifestyle.smoking) newErrors.smoking = 'Please select an option';
       if (!assessmentData.lifestyle.alcohol) newErrors.alcohol = 'Please select an option';
-      if (!assessmentData.lifestyle.exerciseFrequency) newErrors.exerciseFrequency = 'Please select an option';
+      if (!assessmentData.lifestyle.physicalActivity) newErrors.physicalActivity = 'Please select an option';
       if (!assessmentData.lifestyle.dietType) newErrors.dietType = 'Please select an option';
     }
 
@@ -206,17 +206,17 @@ const AssessmentForm = ({ assessmentData, setAssessmentData, onNext }: Assessmen
             <label key={option} className="flex items-center">
               <input
                 type="radio"
-                name="exerciseFrequency"
+                name="physicalActivity"
                 value={option.toLowerCase().replace(' ', '-')}
-                checked={assessmentData.lifestyle.exerciseFrequency === option.toLowerCase().replace(' ', '-')}
-                onChange={(e) => updateField('lifestyle', 'exerciseFrequency', e.target.value)}
+                checked={assessmentData.lifestyle.physicalActivity === option.toLowerCase().replace(' ', '-')}
+                onChange={(e) => updateField('lifestyle', 'physicalActivity', e.target.value)}
                 className="text-red-600 focus:ring-red-500"
               />
               <span className="ml-2 text-gray-700">{option}</span>
             </label>
           ))}
         </div>
-        {errors.exerciseFrequency && <p className="text-red-500 text-sm mt-1">{errors.exerciseFrequency}</p>}
+        {errors.physicalActivity && <p className="text-red-500 text-sm mt-1">{errors.physicalActivity}</p>}
       </div>
 
       <div>
@@ -355,7 +355,7 @@ const AssessmentForm = ({ assessmentData, setAssessmentData, onNext }: Assessmen
           onChange={(e) => updateField('medicalHistory', 'medications', e.target.value)}
           className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-red-500 text-gray-900"
           rows={3}
-          placeholder="List any medications you're currently taking..."
+          placeholder="List any medications you&apos;re currently taking..."
         />
       </div>
     </div>

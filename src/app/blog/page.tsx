@@ -21,85 +21,6 @@ export default function BlogPage() {
   const [selectedCategory, setSelectedCategory] = useState<string>('all');
   const [searchTerm, setSearchTerm] = useState('');
 
-  useEffect(() => {
-    // Mock blog posts data
-    const mockPosts: BlogPost[] = [
-      {
-        id: '1',
-        title: 'Understanding BMI: Your Guide to Healthy Weight Management',
-        excerpt: 'Learn what BMI really means and how to use it as part of your overall health assessment. Discover the limitations and benefits of this common health metric.',
-        author: 'Dr. Sarah Wilson',
-        date: '2024-01-15',
-        category: 'Weight Management',
-        readTime: 5,
-        image: '/blog/bmi-guide.jpg',
-        tags: ['BMI', 'Weight Loss', 'Health Metrics']
-      },
-      {
-        id: '2',
-        title: 'Diabetes Management: Latest Research and Treatment Options',
-        excerpt: 'Stay updated with the most recent advances in diabetes care. From new medications to lifestyle interventions, learn what works best for managing this condition.',
-        author: 'Dr. Michael Chen',
-        date: '2024-01-12',
-        category: 'Diabetes',
-        readTime: 7,
-        image: '/blog/diabetes-research.jpg',
-        tags: ['Diabetes', 'Research', 'Treatment']
-      },
-      {
-        id: '3',
-        title: 'The Mediterranean Diet: Science-Backed Benefits for Heart Health',
-        excerpt: 'Explore why the Mediterranean diet is consistently ranked as one of the healthiest eating patterns. Learn how to incorporate these principles into your daily meals.',
-        author: 'Nutrition Team',
-        date: '2024-01-10',
-        category: 'Nutrition',
-        readTime: 6,
-        image: '/blog/mediterranean-diet.jpg',
-        tags: ['Mediterranean Diet', 'Heart Health', 'Nutrition']
-      },
-      {
-        id: '4',
-        title: 'Stress Management Techniques for Better Metabolic Health',
-        excerpt: 'Discover how chronic stress affects your metabolism and blood sugar levels. Learn practical techniques to reduce stress and improve your overall health.',
-        author: 'Dr. Emily Rodriguez',
-        date: '2024-01-08',
-        category: 'Mental Health',
-        readTime: 4,
-        image: '/blog/stress-management.jpg',
-        tags: ['Stress', 'Mental Health', 'Metabolism']
-      },
-      {
-        id: '5',
-        title: 'Intermittent Fasting: Does It Really Work for Weight Loss?',
-        excerpt: 'Examine the scientific evidence behind intermittent fasting. Learn about different fasting protocols and whether they might be right for your health goals.',
-        author: 'Dr. James Park',
-        date: '2024-01-05',
-        category: 'Weight Management',
-        readTime: 8,
-        image: '/blog/intermittent-fasting.jpg',
-        tags: ['Intermittent Fasting', 'Weight Loss', 'Research']
-      },
-      {
-        id: '6',
-        title: 'Sleep and Diabetes: The Critical Connection',
-        excerpt: 'Understand how sleep quality affects blood sugar control and diabetes management. Get practical tips for improving your sleep hygiene.',
-        author: 'Sleep Specialist Team',
-        date: '2024-01-03',
-        category: 'Diabetes',
-        readTime: 5,
-        image: '/blog/sleep-diabetes.jpg',
-        tags: ['Sleep', 'Diabetes', 'Blood Sugar']
-      }
-    ];
-
-    setPosts(mockPosts);
-    setFilteredPosts(mockPosts);
-  }, []);
-
-  useEffect(() => {
-    filterPosts();
-  }, [posts, selectedCategory, searchTerm]);
-
   const filterPosts = () => {
     let filtered = posts;
 
@@ -119,6 +40,84 @@ export default function BlogPage() {
 
     setFilteredPosts(filtered);
   };
+
+  const mockPosts: BlogPost[] = [
+    {
+      id: '1',
+      title: 'Understanding BMI: Your Guide to Healthy Weight Management',
+      excerpt: 'Learn what BMI really means and how to use it as part of your overall health assessment. Discover the limitations and benefits of this common health metric.',
+      author: 'Dr. Sarah Wilson',
+      date: '2024-01-15',
+      category: 'Weight Management',
+      readTime: 5,
+      image: '/blog/bmi-guide.jpg',
+      tags: ['BMI', 'Weight Loss', 'Health Metrics']
+    },
+    {
+      id: '2',
+      title: 'Diabetes Management: Latest Research and Treatment Options',
+      excerpt: 'Stay updated with the most recent advances in diabetes care. From new medications to lifestyle interventions, learn what works best for managing this condition.',
+      author: 'Dr. Michael Chen',
+      date: '2024-01-12',
+      category: 'Diabetes',
+      readTime: 7,
+      image: '/blog/diabetes-research.jpg',
+      tags: ['Diabetes', 'Research', 'Treatment']
+    },
+    {
+      id: '3',
+      title: 'The Mediterranean Diet: Science-Backed Benefits for Heart Health',
+      excerpt: 'Explore why the Mediterranean diet is consistently ranked as one of the healthiest eating patterns. Learn how to incorporate these principles into your daily meals.',
+      author: 'Nutrition Team',
+      date: '2024-01-10',
+      category: 'Nutrition',
+      readTime: 6,
+      image: '/blog/mediterranean-diet.jpg',
+      tags: ['Mediterranean Diet', 'Heart Health', 'Nutrition']
+    },
+    {
+      id: '4',
+      title: 'Stress Management Techniques for Better Metabolic Health',
+      excerpt: 'Discover how chronic stress affects your metabolism and blood sugar levels. Learn practical techniques to reduce stress and improve your overall health.',
+      author: 'Dr. Emily Rodriguez',
+      date: '2024-01-08',
+      category: 'Mental Health',
+      readTime: 4,
+      image: '/blog/stress-management.jpg',
+      tags: ['Stress', 'Mental Health', 'Metabolism']
+    },
+    {
+      id: '5',
+      title: 'Intermittent Fasting: Does It Really Work for Weight Loss?',
+      excerpt: 'Examine the scientific evidence behind intermittent fasting. Learn about different fasting protocols and whether they might be right for your health goals.',
+      author: 'Dr. James Park',
+      date: '2024-01-05',
+      category: 'Weight Management',
+      readTime: 8,
+      image: '/blog/intermittent-fasting.jpg',
+      tags: ['Intermittent Fasting', 'Weight Loss', 'Research']
+    },
+    {
+      id: '6',
+      title: 'Sleep and Diabetes: The Critical Connection',
+      excerpt: 'Understand how sleep quality affects blood sugar control and diabetes management. Get practical tips for improving your sleep hygiene.',
+      author: 'Sleep Specialist Team',
+      date: '2024-01-03',
+      category: 'Diabetes',
+      readTime: 5,
+      image: '/blog/sleep-diabetes.jpg',
+      tags: ['Sleep', 'Diabetes', 'Blood Sugar']
+    }
+  ];
+
+  useEffect(() => {
+    setPosts(mockPosts);
+    setFilteredPosts(mockPosts);
+  }, []);
+
+  useEffect(() => {
+    filterPosts();
+  }, [posts, selectedCategory, searchTerm, filterPosts]);
 
   const categories = ['all', ...Array.from(new Set(posts.map(post => post.category)))];
 

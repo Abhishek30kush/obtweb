@@ -11,7 +11,7 @@ export default function AboutPage() {
               About Our Mission
             </h1>
             <p className="mt-4 text-xl text-gray-600 max-w-3xl mx-auto">
-              We're dedicated to transforming lives through evidence-based health solutions,
+              We&apos;re dedicated to transforming lives through evidence-based health solutions,
               combining medical expertise with cutting-edge technology.
             </p>
           </div>

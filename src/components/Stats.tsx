@@ -61,19 +61,19 @@ const Stats = () => {
         <div className="mt-16 bg-white bg-opacity-10 rounded-lg p-8">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
             <div>
-              <div className="text-3xl font-bold text-white mb-2">35 lbs</div>
-              <div className="text-red-100">Average Weight Loss</div>
-              <div className="text-red-200 text-sm mt-1">in 6 months</div>
+              <div className="text-3xl font-bold text-red-500 mb-2">35 lbs</div>
+              <div className="text-red-600">Average Weight Loss</div>
+              <div className="text-red-600 text-sm mt-1">in 6 months</div>
             </div>
             <div>
-              <div className="text-3xl font-bold text-white mb-2">2.1%</div>
-              <div className="text-red-100">HbA1c Reduction</div>
-              <div className="text-red-200 text-sm mt-1">diabetes management</div>
+              <div className="text-3xl font-bold text-red-500 mb-2">2.1%</div>
+              <div className="text-red-600">HbA1c Reduction</div>
+              <div className="text-red-600 text-sm mt-1">diabetes management</div>
             </div>
             <div>
-              <div className="text-3xl font-bold text-white mb-2">87%</div>
-              <div className="text-red-100">Medication Reduction</div>
-              <div className="text-red-200 text-sm mt-1">for diabetes patients</div>
+              <div className="text-3xl font-bold text-red-500 mb-2">87%</div>
+              <div className="text-red-600">Medication Reduction</div>
+              <div className="text-red-600 text-sm mt-1">for diabetes patients</div>
             </div>
           </div>
         </div>

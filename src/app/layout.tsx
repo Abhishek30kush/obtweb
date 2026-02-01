@@ -21,6 +21,9 @@ export const metadata: Metadata = {
   title: 'Obesity & Diabetes Management Platform',
   description: 'AI-powered health platform for personalized obesity and diabetes management with diet plans, consultations, and health products.',
   keywords: 'obesity, diabetes, health, diet, nutrition, weight loss, medical platform',
+  icons: {
+    icon: '/logo.svg',
+  },
 }
 
 export default function RootLayout({
